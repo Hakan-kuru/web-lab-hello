@@ -24,3 +24,4 @@
  ```
 
  ## Ekran Goruntusu
+ ![v1.0.0](images/v1main.png)
