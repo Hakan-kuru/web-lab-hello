@@ -6,16 +6,12 @@
 
 html, body, #root {
   width: 100%;
-  margin: 0;
-  padding: 0;
+  height: 100%;
 }
 
 body {
   font-family: system-ui, -apple-system, sans-serif;
   line-height: 1.6;
   min-width: 320px;
-}
-
-#root {
-  width: 100%;
+  background-color: #F9FAFB; /* tokens: --color-surface */
 }
